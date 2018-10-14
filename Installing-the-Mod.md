@@ -1,15 +1,12 @@
-[Music Choices](https://github.com/Tmtravlr/MusicChoices/wiki)
+[Music Choices](https://github.com/HAN-105/Music-Choices/wiki)
 =============
-###### By Tmtravlr
-
-***
 
 ### Installing the mod
 
 ***
 
-###### [[Next](https://github.com/Tmtravlr/MusicChoices/wiki/Setting-up-the-Resource-Pack)] Setting up the resource pack
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#installing-and-setting-up)]
+###### [[Next](https://github.com/HAN-105/Music-Choices/wiki/Setting-up-the-Resource-Pack)] Setting up the resource pack
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#installing-and-setting-up)]
 
 ***
 
@@ -27,7 +24,7 @@ This is just a regular client-side forge mod (make sure not to install it on a s
 
 ***
 
-###### [[Next](https://github.com/Tmtravlr/MusicChoices/wiki/Setting-up-the-Resource-Pack)] Setting up the resource pack
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#installing-and-setting-up)]
+###### [[Next](https://github.com/HAN-105/Music-Choices/wiki/Setting-up-the-Resource-Pack)] Setting up the resource pack
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#installing-and-setting-up)]
 
 ***
