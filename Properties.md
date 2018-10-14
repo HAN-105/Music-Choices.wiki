@@ -1,12 +1,9 @@
-[Music Choices](https://github.com/Tmtravlr/MusicChoices/wiki)
+[Music Choices](https://github.com/HAN-105/Music-Choices/wiki)
 =============
-###### By Tmtravlr
-
-***
 
 # Properties
 
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ### "overlap"
 
@@ -24,7 +21,7 @@
 
 ***
 
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ### "priority"
 
@@ -42,7 +39,7 @@
 
 ***
 
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
 
@@ -62,7 +59,7 @@
 
 ***
 
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
 
@@ -82,7 +79,7 @@
 
 ***
 
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
 
@@ -110,7 +107,7 @@ List of strings representing the entities' NBT values. Note that the mod will tr
 
 ***
 
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ### "boss stop"
 
@@ -136,7 +133,7 @@ List of strings representing the entities' NBT values. Note that the mod will tr
 
 ***
 
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
 
@@ -164,7 +161,7 @@ List of strings representing the entities' NBT values. Note that the mod will tr
 
 ***
 
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ### "battle"
 
@@ -190,7 +187,7 @@ List of entity IDs.
 
 ***
 
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ### "battle blacklist"
 
@@ -216,7 +213,7 @@ List of entity IDs.
 
 ***
 
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ### "battle stop"
 
@@ -242,7 +239,7 @@ List of entity IDs.
 
 ***
 
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
 
@@ -269,7 +266,7 @@ List of entity IDs.
 
 ***
 
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
 
@@ -294,7 +291,7 @@ List of entity IDs.
 
 ***
 
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
 
@@ -314,7 +311,7 @@ List of entity IDs.
 
 ***
 
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
 
@@ -341,7 +338,7 @@ List of entity IDs.
 
 ***
 
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
 
@@ -368,7 +365,7 @@ List of entity IDs.
 
 ***
 
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
 
@@ -395,7 +392,7 @@ List of entity IDs.
 
 ***
 
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
 
@@ -423,7 +420,7 @@ List of entity IDs.
 
 ***
 
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
 
@@ -450,7 +447,7 @@ List of entity IDs.
 
 ***
 
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
 
@@ -477,7 +474,7 @@ List of entity IDs.
 
 ***
 
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
 
@@ -508,7 +505,7 @@ List of entity IDs.
 
 ***
 
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
 
@@ -536,7 +533,7 @@ List of entity IDs.
 
 ***
 
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
 
@@ -563,7 +560,7 @@ List of entity IDs.
 
 ***
 
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
 
@@ -583,7 +580,7 @@ List of entity IDs.
 
 ***
 
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
 
@@ -603,4 +600,4 @@ List of entity IDs.
 
 ***
 
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#list-of-all-types-to-add-in-soundsjson)]
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
