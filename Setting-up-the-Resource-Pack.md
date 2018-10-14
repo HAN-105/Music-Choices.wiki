@@ -1,16 +1,13 @@
-[Music Choices](https://github.com/Tmtravlr/MusicChoices/wiki)
+[Music Choices](https://github.com/HAN-105/Music-Choices/wiki)
 =============
-###### By Tmtravlr
-
-***
 
 ### Setting up the resource pack
 
 ***
 
-###### [[Previous](https://github.com/Tmtravlr/MusicChoices/wiki/Installing-the-Mod)] Installing the mod
-###### [[Next](https://github.com/Tmtravlr/MusicChoices/wiki/Adding-New-Music-to-the-Resource-Pack)] Adding new music to the resource pack
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#installing-and-setting-up)]
+###### [[Previous](https://github.com/HAN-105/Music-Choices/wiki/Installing-the-Mod)] Installing the mod
+###### [[Next](https://github.com/HAN-105/Music-Choices/wiki/Adding-New-Music-to-the-Resource-Pack)] Adding new music to the resource pack
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#installing-and-setting-up)]
 
 ***
 
@@ -39,8 +36,8 @@ So you've got the mod downloaded and running... now what? Now you need to create
 
 ***
 
-###### [[Previous](https://github.com/Tmtravlr/MusicChoices/wiki/Installing-the-Mod)] Installing the mod
-###### [[Next](https://github.com/Tmtravlr/MusicChoices/wiki/Adding-New-Music-to-the-Resource-Pack)] Adding new music to the resource pack
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#installing-and-setting-up)]
+###### [[Previous](https://github.com/THAN-105/Music-Choices/wiki/Installing-the-Mod)] Installing the mod
+###### [[Next](https://github.com/HAN-105/Music-Choices/wiki/Adding-New-Music-to-the-Resource-Pack)] Adding new music to the resource pack
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#installing-and-setting-up)]
 
 ***
