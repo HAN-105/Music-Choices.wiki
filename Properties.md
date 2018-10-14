@@ -3,8 +3,6 @@
 
 # Properties
 
-###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
-
 ### "overlap"
 
 ***
@@ -19,9 +17,9 @@
 
 **Example:** `"overlap": true`
 
-***
-
 ###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
+
+***
 
 ### "priority"
 
@@ -36,8 +34,6 @@
 **Default:** 1
 
 **Example:** `"priority": 2`
-
-***
 
 ###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
@@ -57,8 +53,6 @@
 
 **Example:** `"menu": true` 
 
-***
-
 ###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
@@ -76,8 +70,6 @@
 **Default:** false
 
 **Example:** `"credits": true`
-
-***
 
 ###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
@@ -105,8 +97,6 @@ List of strings representing the entities' NBT values. Note that the mod will tr
 ]
 ```
 
-***
-
 ###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ### "boss stop"
@@ -130,8 +120,6 @@ List of strings representing the entities' NBT values. Note that the mod will tr
 	"{id:Zombie, CustomName:\"Bob the Destroyer\", CanPickUpLoot:true}"
 ]
 ```
-
-***
 
 ###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
@@ -159,8 +147,6 @@ List of strings representing the entities' NBT values. Note that the mod will tr
 ]
 ```
 
-***
-
 ###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ### "battle"
@@ -184,8 +170,6 @@ List of entity IDs.
 	"Silverfish"
 ]
 ```
-
-***
 
 ###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
@@ -211,8 +195,6 @@ List of entity IDs.
 ]
 ```
 
-***
-
 ###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ### "battle stop"
@@ -236,8 +218,6 @@ List of entity IDs.
 	"Silverfish"
 ]
 ```
-
-***
 
 ###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
@@ -264,8 +244,6 @@ List of entity IDs.
 ]
 ```
 
-***
-
 ###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
@@ -289,8 +267,6 @@ List of entity IDs.
 
 **Example:** `"event": "login"`
 
-***
-
 ###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
@@ -308,8 +284,6 @@ List of entity IDs.
 **Default:** "any"
 
 **Example:** `"creative": "true"`
-
-***
 
 ###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
@@ -336,8 +310,6 @@ List of entity IDs.
 ]
 ```
 
-***
-
 ###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
@@ -363,8 +335,6 @@ List of entity IDs.
 ]
 ```
 
-***
-
 ###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
@@ -389,8 +359,6 @@ List of entity IDs.
 	"JUNGLE"
 ]
 ```
-
-***
 
 ###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
@@ -418,8 +386,6 @@ List of entity IDs.
 ]
 ```
 
-***
-
 ###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
@@ -445,8 +411,6 @@ List of entity IDs.
 ]
 ```
 
-***
-
 ###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
@@ -471,8 +435,6 @@ List of entity IDs.
 	0
 ]
 ```
-
-***
 
 ###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
@@ -503,8 +465,6 @@ List of entity IDs.
 ]
 ```
 
-***
-
 ###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
@@ -531,8 +491,6 @@ List of entity IDs.
 ]
 ```
 
-***
-
 ###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
@@ -558,8 +516,6 @@ List of entity IDs.
 ]
 ```
 
-***
-
 ###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
@@ -578,8 +534,6 @@ List of entity IDs.
 
 **Example:** `"height minimum": 32`
 
-***
-
 ###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
 ***
@@ -597,7 +551,5 @@ List of entity IDs.
 **Default:** largest integer value
 
 **Example:** `"height maximum": 64`
-
-***
 
 ###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
