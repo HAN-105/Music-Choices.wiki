@@ -1,16 +1,13 @@
 [Music Choices](https://github.com/Tmtravlr/MusicChoices/wiki)
 =============
-###### By Tmtravlr
-
-***
 
 ### Adding new music to the resource pack
 
 ***
 
-###### [[Next](https://github.com/Tmtravlr/MusicChoices/wiki/Adding-Options-to-the-Resource-Pack)] Adding options to the resource pack
-###### [[Previous](https://github.com/Tmtravlr/MusicChoices/wiki/Setting-up-the-Resource-Pack)] Setting up the resource pack
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#installing-and-setting-up)]
+###### [[Next](https://github.com/HAN-105/Music-Choices/wiki/Adding-Options-to-the-Resource-Pack)] Adding options to the resource pack
+###### [[Previous](https://github.com/HAN-105/Music-Choices/wiki/Setting-up-the-Resource-Pack)] Setting up the resource pack
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#installing-and-setting-up)]
 
 ***
 
