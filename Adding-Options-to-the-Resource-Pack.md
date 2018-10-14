@@ -1,15 +1,12 @@
-[Music Choices](https://github.com/Tmtravlr/MusicChoices/wiki)
+[Music Choices](https://github.com/HAN-105/Music-Choices/wiki)
 =============
-###### By Tmtravlr
-
-***
 
 ### Adding options to the resource pack
 
 ***
 
-###### [[Previous](https://github.com/Tmtravlr/MusicChoices/wiki/Adding-New-Music-to-the-Resource-Pack)] Adding new music to the resource pack
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#installing-and-setting-up)]
+###### [[Previous](https://github.com/HAN-105/Music-Choices/wiki/Adding-New-Music-to-the-Resource-Pack)] Adding new music to the resource pack
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#installing-and-setting-up)]
 
 ***
 
@@ -36,7 +33,7 @@ To change the mod options through the resource pack, you will have to add an ent
 }
 ```
 
-4.) Then you can add the options you want to change. A full list of them is here https://github.com/Tmtravlr/MusicChoices/wiki#list-of-options-to-add-in-soundsjson, but here is an example:
+4.) Then you can add the options you want to change. A full list of them is here https://github.com/HAN-105/Music-Choices/wiki#list-of-options-to-add-in-soundsjson, but here is an example:
 ```
 {
 
@@ -53,7 +50,7 @@ To change the mod options through the resource pack, you will have to add an ent
 
 ***
 
-###### [[Previous](https://github.com/Tmtravlr/MusicChoices/wiki/Adding-New-Music-to-the-Resource-Pack)] Adding new music to the resource pack
-###### [[Back](https://github.com/Tmtravlr/MusicChoices/wiki#installing-and-setting-up)]
+###### [[Previous](https://github.com/HAN-105/Music-Choices/wiki/Adding-New-Music-to-the-Resource-Pack)] Adding new music to the resource pack
+###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#installing-and-setting-up)]
 
 ***
