@@ -99,6 +99,8 @@ List of strings representing the entities' NBT values. Note that the mod will tr
 
 ###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
+***
+
 ### "boss stop"
 
 ***
@@ -149,6 +151,8 @@ List of strings representing the entities' NBT values. Note that the mod will tr
 
 ###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
+***
+
 ### "battle"
 
 ***
@@ -173,6 +177,8 @@ List of entity IDs.
 
 ###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
 
+***
+
 ### "battle blacklist"
 
 ***
@@ -196,6 +202,8 @@ List of entity IDs.
 ```
 
 ###### [[Back](https://github.com/HAN-105/Music-Choices/wiki#list-of-all-types-to-add-in-soundsjson)]
+
+***
 
 ### "battle stop"
 
