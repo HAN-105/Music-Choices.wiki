@@ -1,8 +1,5 @@
 [Music Choices](https://github.com/Tmtravlr/MusicChoices/wiki)
 =============
-###### By Tmtravlr
-
-***
 
 Welcome to the Music Choices Wiki! Here I'll provide some instructions and directions about what this mod does and how to use it.
 
